@@ -1,0 +1,14 @@
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.exe
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.deps.json
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.runtimeconfig.json
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.runtimeconfig.dev.json
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.dll
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\bin\Debug\netcoreapp3.1\bezugskalkulation.pdb
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.csproj.AssemblyReference.cache
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.AssemblyInfoInputs.cache
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.AssemblyInfo.cs
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.csproj.CoreCompileInputs.cache
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.dll
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.pdb
+C:\Users\u054781039\source\repos\bezugskalkulation\bezugskalkulation\obj\Debug\netcoreapp3.1\bezugskalkulation.genruntimeconfig.cache
